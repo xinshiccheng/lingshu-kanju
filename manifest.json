@@ -1,0 +1,29 @@
+{
+  "plugins": [
+    {
+      "id": "kanju",
+      "name": "看剧AI",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-23",
+      "author": "lingshu-user",
+      "description": "看剧AI 影视库：聚合电影、剧集、短剧、动漫、综艺与纪录片，支持首页推荐、榜单发现、关键词搜索与多线路在线播放。",
+      "sourceUrl": "https://kanju.ai/",
+      "categories": [
+        "video"
+      ],
+      "tags": [
+        "影视",
+        "电影",
+        "剧集",
+        "短剧",
+        "动漫",
+        "综艺"
+      ],
+      "languages": [
+        "zh-Hans"
+      ],
+      "contentRating": "suggestive",
+      "minRuntimeVersion": "1.7.0"
+    }
+  ]
+}
